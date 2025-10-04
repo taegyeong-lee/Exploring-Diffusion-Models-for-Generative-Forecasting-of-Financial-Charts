@@ -136,6 +136,12 @@ run_generation(
 )
 ```
 
+## Ground truth sample  
+<img src="figures/gt_sample.png" height="600" alt="Image description">
+
+
+## Generated sample  
+<img src="figures/gen_sample.png" height="600" alt="Image description">
 ---
 
 ## Results (from the paper)
