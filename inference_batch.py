@@ -119,10 +119,10 @@ def run_generation(
 # Example run
 if __name__ == "__main__":
     run_generation(
-        unet_path=r"C:\Users\user\Desktop\checkpoint-28000\unet",
+        unet_path=r"checkpoint-28000/unet",
         base_model="stable-diffusion-v1-5/stable-diffusion-v1-5",
-        input_dir=r"C:\Users\user\Desktop\crypto_diffusion\charts_btc_eval_all\input",
-        output_dir=r"C:\Users\user\Desktop\crypto_diffusion\generated_28000_all_04",
+        input_dir=r"charts_btc_eval_all/input",
+        output_dir=r"generated_28000",
         steps=20,
         guidance_scale=2.0,
         image_guidance_scale=1.0,
